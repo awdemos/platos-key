@@ -49,3 +49,6 @@ cargo build --release # optimized build
 - The demo uses synthetic latent vectors; high accuracy there does not imply real-model transfer.
 - Real "Plato's Key" evaluation requires: facts recalled by both models, key extraction at chosen layer/token, map fit on train split, layer selection on validation, test transfer accuracy, and self-swap baseline.
 - Do not claim end-to-end LLM support unless hidden-state extraction/inference integration is actually implemented.
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
