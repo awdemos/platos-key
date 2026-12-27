@@ -1,12 +1,5 @@
 # platos-key
 
-<!-- product-intro-video -->
-<a href="https://github.com/awdemos/platos-key/releases/download/intro-video/awdemos-platos-key-intro.mp4?v=3"><img src="https://github.com/awdemos/platos-key/releases/download/intro-video/awdemos-platos-key-preview.gif?v=3" alt="Plato's Key intro video preview (click for full video with sound)" width="100%"></a>
-
-<p align="center"><a href="https://github.com/awdemos/platos-key/releases/download/intro-video/awdemos-platos-key-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/platos-key/releases/download/intro-video/awdemos-platos-key-poster.jpg?v=3">Poster image</a></p>
-<!-- /product-intro-video -->
-
-
 A small Rust library that fits a rotation matrix plus a single global scale to move one set of fact vectors into the space of another set. It does not talk to any language model: you supply the matrices.
 
 ## What this implements
