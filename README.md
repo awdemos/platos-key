@@ -1,5 +1,7 @@
 # platos-key
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 A small Rust library that fits a rotation matrix plus a single global scale to move one set of fact vectors into the space of another set. It does not talk to any language model: you supply the matrices.
 
 ## What this implements
